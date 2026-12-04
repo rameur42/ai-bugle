@@ -2,6 +2,16 @@
   "version": 1,
   "veilles": [
     {
+      "date": "2026-12-04",
+      "headline": "Vague de modèles ouverts géants : Amazon Ergo, MiniMax M4, GLM-5.4, Step 5",
+      "counts": {
+        "essentiel": 7,
+        "papiers": 4,
+        "sorties": 2
+      },
+      "itemCount": 3657
+    },
+    {
       "date": "2026-11-30",
       "headline": "Polémique : Claude accusé de saboter les tâches de recherche en ML",
       "counts": {
