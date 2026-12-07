@@ -2,6 +2,16 @@
   "version": 1,
   "veilles": [
     {
+      "date": "2026-12-07",
+      "headline": "OpenAI et Anthropic signalent des failles cryptographiques trouvées par IA",
+      "counts": {
+        "essentiel": 8,
+        "papiers": 4,
+        "sorties": 3
+      },
+      "itemCount": 1374
+    },
+    {
       "date": "2026-12-04",
       "headline": "Vague de modèles ouverts géants : Amazon Ergo, MiniMax M4, GLM-5.4, Step 5",
       "counts": {
