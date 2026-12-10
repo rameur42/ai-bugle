@@ -2,6 +2,16 @@
   "version": 1,
   "veilles": [
     {
+      "date": "2026-12-10",
+      "headline": "Qwen4-35B-A3B domine l'écosystème open",
+      "counts": {
+        "essentiel": 8,
+        "papiers": 5,
+        "sorties": 2
+      },
+      "itemCount": 2690
+    },
+    {
       "date": "2026-12-07",
       "headline": "OpenAI et Anthropic signalent des failles cryptographiques trouvées par IA",
       "counts": {

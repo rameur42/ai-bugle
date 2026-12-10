@@ -1,0 +1,505 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T19:45:47.538Z",
+  "lookbackHours": 78,
+  "itemCount": 2690,
+  "model": "claude-sonnet-5-5",
+  "brief": {
+    "essentiel": [
+      {
+        "cat": "Modèles",
+        "title": "Qwen4-35B-A3B domine l'écosystème open",
+        "lead": "Qwen4-35B-A3B, un modèle MoE multimodal (35 Md de paramètres, ~3 Md actifs), écrase les tendances Hugging Face avec ses variantes.",
+        "text": "Le dépôt officiel et ses FP8 sont suivis de GGUF, de versions « uncensored » et « abliterated » téléchargées par millions. Les discussions sur le « local LLM » et l'usage de Qwen dans Datasette confirment l'adoption locale, mais la fiche brute ne décrit pas les performances.",
+        "sources": [
+          {
+            "title": "Qwen/Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "source": "HF Models"
+          },
+          {
+            "title": "unsloth/Qwen4-35B-A3B-GGUF",
+            "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+            "source": "HF Models"
+          },
+          {
+            "title": "Local LLM development is here?",
+            "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+            "source": "blog.klabbet.com"
+          },
+          {
+            "title": "Local LLM development is here?",
+            "url": "https://news.ycombinator.com/item?id=50806994",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "Mixture of Experts",
+          "Quantization GGUF",
+          "Abliteration"
+        ]
+      },
+      {
+        "cat": "Modèles",
+        "title": "Nano Banana 3 de Google",
+        "lead": "Google lance Nano Banana 3, son modèle de génération et d'édition d'images, déjà intégré à Search et sur OpenRouter.",
+        "text": "Il succède à Nano Banana 2.1 et met en avant un contrôle créatif plus précis. Il a fortement buzzé sur Hacker News (plus de 1 300 points). Google met aussi à jour SynthID Detector pour vérifier les contenus C2PA.",
+        "sources": [
+          {
+            "title": "New model: Google: Nano Banana 3",
+            "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "Nano Banana 3 brings precise creative control to your images",
+            "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+            "source": "Google DeepMind"
+          },
+          {
+            "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+            "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+            "source": "Google AI"
+          }
+        ],
+        "notions": [
+          "Édition d'image par IA",
+          "SynthID",
+          "C2PA"
+        ]
+      },
+      {
+        "cat": "Sécurité",
+        "title": "Cyber-capacités : Kimi K3.1 Pro rattrape Claude Mythos 5",
+        "lead": "Une évaluation sur de nouveaux « cyber ranges » indique que Kimi K3.1 Pro, un modèle ouvert, performe comme Claude Mythos 5.",
+        "text": "Anthropic interdit désormais dans sa politique d'usage certaines utilisations en cryptanalyse, ce qui a déclenché un débat de chercheurs en cryptographie. Côté académique, plusieurs papiers traitent des agents offensifs, avec une évaluation d'IA contre des pirates sur des engagements prolongés.",
+        "sources": [
+          {
+            "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+            "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+            "source": "aisi.gov.uk"
+          },
+          {
+            "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+            "url": "https://news.ycombinator.com/item?id=50826435",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Quoting Anthropic",
+            "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+            "source": "Simon Willison"
+          },
+          {
+            "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+            "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+            "source": "web.eecs.umich.edu"
+          },
+          {
+            "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+            "url": "https://news.ycombinator.com/item?id=50813672",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "Cyber range",
+          "Red teaming",
+          "Capacités offensives des LLM"
+        ]
+      },
+      {
+        "cat": "Régulation",
+        "title": "Washington : surveillance de l'IA de pointe et moratoire sur les data centers",
+        "lead": "Un projet de loi fédéral de supervision de l'IA de frontière circule, et le sénateur Hawley dépose le premier moratoire sur les data centers venu d'un républicain.",
+        "text": "Parallèlement, des sénateurs présents à l'audition de Jensen Huang auraient reçu 1,2 M$ de dons liés à Anthropic, ce qui alimente la polémique sur l'influence du secteur.",
+        "sources": [
+          {
+            "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+            "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+            "source": "sarajacobs.house.gov"
+          },
+          {
+            "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+            "url": "https://news.ycombinator.com/item?id=50833479",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+            "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+            "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+            "source": "ibtimes.co.uk"
+          },
+          {
+            "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+            "url": "https://news.ycombinator.com/item?id=50812001",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "Frontier AI oversight",
+          "Moratoire data centers",
+          "Lobbying IA"
+        ]
+      },
+      {
+        "cat": "Infra",
+        "title": "Nvidia fragilise les projets de data centers",
+        "lead": "Nvidia a publié de nouvelles mises en garde sur son activité, et le data center Nscale dédié à Anthropic est mis en pause.",
+        "text": "Le salaire de Jensen Huang est ramené à 1 $, et TechCrunch se demande si le paradoxe de Jevons de l'IA s'essouffle. Ces signaux de prudence côté capex contrastent avec les levées de fonds continues des startups.",
+        "sources": [
+          {
+            "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+            "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Nvidia just issued a slew of new warnings about problems with its business",
+            "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "AI’s Jevons paradox may be losing steam",
+            "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+            "source": "TechCrunch AI"
+          }
+        ],
+        "notions": [
+          "Paradoxe de Jevons",
+          "Capex IA",
+          "Surcapacité GPU"
+        ]
+      },
+      {
+        "cat": "Recherche",
+        "title": "MiniMax-M4 et le rôle du harnais d'agent",
+        "lead": "MiniMax montre que, pour un même checkpoint M4, le choix du harnais de code change fortement les résultats sur 230 tâches.",
+        "text": "Le rapport M4 vise la performance sous contrainte de calcul. Une vague de papiers sur l'auto-amélioration récursive des harnais d'agents appuie l'idée que l'échafaudage compte autant que le modèle.",
+        "sources": [
+          {
+            "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+            "url": "https://huggingface.co/papers/2612.13801",
+            "source": "HF Daily Papers"
+          },
+          {
+            "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+            "url": "https://arxiv.org/abs/2612.11484v1",
+            "source": "arXiv"
+          },
+          {
+            "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+            "url": "https://arxiv.org/abs/2612.15230v1",
+            "source": "arXiv"
+          }
+        ],
+        "notions": [
+          "Agent harness",
+          "Recursive self-improvement",
+          "Agentic coding"
+        ]
+      },
+      {
+        "cat": "Outils",
+        "title": "Voix et transcription : vague de modèles",
+        "lead": "Cohere sort Transcribe 2 (deux modèles, dont un très compact) et Google DeepMind publie un outil de transcription robuste.",
+        "text": "D'autres acteurs suivent : QVAC TranscribePsy2 en multilingue et Phonon TTS passé à 15 langues. Earshot propose de la reconnaissance vocale entièrement locale, sur l'appareil.",
+        "sources": [
+          {
+            "title": "CohereLabs/cohere-transcribe-2.0",
+            "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+            "source": "HF Models"
+          },
+          {
+            "title": "Accurate, robust transcription for real-world audio",
+            "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+            "source": "Google DeepMind"
+          },
+          {
+            "title": "A web app for running live transcription through Cohere Transcribe 2",
+            "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+            "source": "Simon Willison"
+          }
+        ],
+        "notions": [
+          "Reconnaissance vocale (ASR)",
+          "Inférence on-device",
+          "TTS multilingue"
+        ]
+      },
+      {
+        "cat": "Recherche",
+        "title": "Modèles entraînés sur les poids et cerveaux",
+        "lead": "Theta, un modèle de fondation entraîné directement sur des poids de réseaux de neurones, et le Universal Brain Model de Meta (113 000 heures, cinq types de capteurs) retiennent l'attention.",
+        "text": "Les deux ouvrent de nouvelles modalités de données. Les détails de performance ne sont pas dans les items, donc l'impact reste à vérifier.",
+        "sources": [
+          {
+            "title": "Theta – A foundation model trained on neural network weights directly",
+            "url": "https://weightspacelabs.ai/theta/",
+            "source": "weightspacelabs.ai"
+          },
+          {
+            "title": "Theta – A foundation model trained on neural network weights directly",
+            "url": "https://news.ycombinator.com/item?id=50823377",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+            "url": "https://github.com/facebookresearch/universal-brain",
+            "source": "github.com"
+          },
+          {
+            "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+            "url": "https://news.ycombinator.com/item?id=50832741",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "Weight-space learning",
+          "Décodage cérébral",
+          "Foundation model"
+        ]
+      }
+    ],
+    "papiers": [
+      {
+        "cat": "Recherche",
+        "title": "L'oubli des modèles est souvent factice",
+        "lead": "L'Erasure Index montre que des modèles « désappris » conservent la connaissance, qu'on retrouve à bas coût en réapprenant.",
+        "text": "Les benchmarks qui vérifient seulement l'absence de production du fait ne distinguent pas suppression et masquage. Le coût de ré-apprentissage devient le critère.",
+        "sources": [
+          {
+            "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+            "url": "https://huggingface.co/papers/2612.05870",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "Machine unlearning",
+          "Relearning attack"
+        ]
+      },
+      {
+        "cat": "Recherche",
+        "title": "Modèles bouclés : passage à l'échelle",
+        "lead": "Une étude contrôlée de modèles de langage bouclés (mêmes couches réexécutées) ajoute de la profondeur sans paramètres supplémentaires.",
+        "text": "Elle est accompagnée de MixLoop pour le serving. Une foule de travaux sur le sujet (LoopMax, LoopDAS…) montre un thème en forte croissance.",
+        "sources": [
+          {
+            "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+            "url": "https://huggingface.co/papers/2612.13385",
+            "source": "HF Daily Papers"
+          },
+          {
+            "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+            "url": "https://huggingface.co/papers/2612.15467",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "Looped transformers",
+          "Calcul adaptatif en profondeur"
+        ]
+      },
+      {
+        "cat": "Recherche",
+        "title": "Agents de contrôle d'ordinateur",
+        "lead": "Les Action Decision Models apprennent des préférences d'action réutilisables pour le contrôle d'ordinateur, car une action plausible ne garantit pas la progression.",
+        "text": "ClickWise cible aussi le grounding GUI, où un clic erroné fait dérailler la tâche entière.",
+        "sources": [
+          {
+            "title": "Action Decision Models for Computer Use",
+            "url": "https://huggingface.co/papers/2612.11711",
+            "source": "HF Daily Papers"
+          },
+          {
+            "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+            "url": "https://huggingface.co/papers/2612.11116",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "GUI grounding",
+          "Computer-use agents"
+        ]
+      },
+      {
+        "cat": "Recherche",
+        "title": "Benchmarks vidéo contournables",
+        "lead": "Mind the Floor montre qu'une grande partie des benchmarks vidéo temporels récompense des statistiques d'annotation plutôt que le visionnage.",
+        "text": "Ces scores surestiment donc la compréhension vidéo réelle des modèles.",
+        "sources": [
+          {
+            "title": "Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?",
+            "url": "https://huggingface.co/papers/2612.11940",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "Fuite de benchmark",
+          "Biais d'annotation"
+        ]
+      },
+      {
+        "cat": "Recherche",
+        "title": "Lignée des LLM par les poids",
+        "lead": "Spanner propose une distance entre modèles calculée uniquement sur les poids, valable entre architectures et tokenizers différents.",
+        "text": "Cela aide à tracer les filiations dans l'écosystème ouvert très remixé.",
+        "sources": [
+          {
+            "title": "Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers",
+            "url": "https://huggingface.co/papers/2611.41556",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "Model lineage",
+          "Model merging"
+        ]
+      }
+    ],
+    "sorties": [
+      {
+        "cat": "Modèles",
+        "title": "Nano Banana 3",
+        "lead": "Google sort Nano Banana 3, modèle d'image avec édition précise, accessible via Search et l'API.",
+        "text": "Il accepte texte et image en entrée avec un contexte de 131 k tokens.",
+        "sources": [
+          {
+            "title": "New model: Google: Nano Banana 3",
+            "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "Nano Banana 3 brings precise creative control to your images",
+            "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+            "source": "Google DeepMind"
+          }
+        ],
+        "notions": [
+          "Génération d'image",
+          "Édition par prompt"
+        ]
+      },
+      {
+        "cat": "Modèles",
+        "title": "Qwen4-35B-A3B",
+        "lead": "Qwen publie Qwen4-35B-A3B, un MoE image-texte avec version FP8 officielle.",
+        "text": "Les benchmarks ne sont pas détaillés dans les items fournis.",
+        "sources": [
+          {
+            "title": "Qwen/Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "source": "HF Models"
+          },
+          {
+            "title": "Qwen/Qwen4-35B-A3B-FP8",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+            "source": "HF Models"
+          }
+        ],
+        "notions": [
+          "MoE",
+          "Quantization FP8"
+        ]
+      }
+    ]
+  },
+  "approfondir": [
+    {
+      "label": "🔬 Papiers",
+      "items": [
+        {
+          "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+          "url": "https://huggingface.co/papers/2612.11463",
+          "source": "HF Daily Papers",
+          "meta": "▲150 · Muxi Diao, Lele Yang, Jiankang Chen, Bin Wen et al."
+        },
+        {
+          "title": "Coding2Anything",
+          "url": "https://huggingface.co/papers/2612.11844",
+          "source": "HF Daily Papers",
+          "meta": "▲132 · Ke Wang, Jingtong Tan, Chengyu Shen, Zhen Hao Wong et al."
+        },
+        {
+          "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+          "url": "https://huggingface.co/papers/2612.13820",
+          "source": "HF Daily Papers",
+          "meta": "▲114 · Yifei Li, Juncheng Yan, Naichuan Zheng, Jack Tang et al."
+        },
+        {
+          "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+          "url": "https://huggingface.co/papers/2612.15097",
+          "source": "HF Daily Papers",
+          "meta": "▲51 · Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang et al."
+        },
+        {
+          "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+          "url": "https://huggingface.co/papers/2612.13254",
+          "source": "HF Daily Papers",
+          "meta": "▲33 · Chuan Xiao, Zhengbo Jiao, Yiming Cheng, Juanxi Tian et al."
+        },
+        {
+          "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+          "url": "https://huggingface.co/papers/2612.14240",
+          "source": "HF Daily Papers",
+          "meta": "▲33 · Haobo Yuan, Yueyi Sun, Yujing Wang, Ceyuan Yang et al."
+        },
+        {
+          "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+          "url": "https://huggingface.co/papers/2612.00978",
+          "source": "HF Daily Papers",
+          "meta": "▲31 · Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang et al."
+        },
+        {
+          "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+          "url": "https://huggingface.co/papers/2612.11116",
+          "source": "HF Daily Papers",
+          "meta": "▲27 · Yoonsik Park, Doohyuk Jang, Hyun Ryu, Eunho Yang et al."
+        }
+      ]
+    },
+    {
+      "label": "💬 Discussions",
+      "items": [
+        {
+          "title": "Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "source": "Hacker News",
+          "meta": "1306pts · 591 comments"
+        },
+        {
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "source": "Hacker News",
+          "meta": "1101pts · 676 comments"
+        },
+        {
+          "title": "Why are we taking AI executives seriously?",
+          "url": "https://news.ycombinator.com/item?id=50822944",
+          "source": "Hacker News",
+          "meta": "833pts · 770 comments"
+        },
+        {
+          "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+          "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+          "source": "Hacker News",
+          "meta": "788pts · 762 comments"
+        },
+        {
+          "title": "After Oakland installed classroom air purifiers, kids missed less school",
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+          "source": "Hacker News",
+          "meta": "719pts · 342 comments"
+        },
+        {
+          "title": "State of AI, 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "source": "Hacker News",
+          "meta": "625pts · 198 comments"
+        }
+      ]
+    }
+  ]
+}
