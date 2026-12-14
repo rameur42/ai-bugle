@@ -2,6 +2,16 @@
   "version": 1,
   "veilles": [
     {
+      "date": "2026-12-14",
+      "headline": "GPT-6.3 Astra, nouveau flagship d'OpenAI",
+      "counts": {
+        "essentiel": 8,
+        "papiers": 4,
+        "sorties": 3
+      },
+      "itemCount": 1218
+    },
+    {
       "date": "2026-12-10",
       "headline": "Qwen4-35B-A3B domine l'écosystème open",
       "counts": {
