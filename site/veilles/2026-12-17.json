@@ -1,0 +1,503 @@
+{
+  "version": 1,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T10:59:37.159Z",
+  "lookbackHours": 78,
+  "itemCount": 2458,
+  "model": "claude-sonnet-5-5",
+  "brief": {
+    "essentiel": [
+      {
+        "cat": "Modèles",
+        "title": "DeepSeek V4.1 Flash 1214 : mise à jour orientée agents de code",
+        "lead": "DeepSeek a publié le 14 décembre V4.1 Flash 1214, une mise à jour pour les agents de code et l'usage d'ordinateur, avec appels d'outils en parallèle et contexte d'un million de tokens.",
+        "text": "Le modèle est déjà sur OpenRouter (versions standard et batch) et sur Hugging Face, avec des variantes GGUF et « uncensored » en quelques heures. Il a fait l'un des plus gros fils de la période sur Hacker News (plus de 1 000 commentaires). Les items fournis ne donnent aucun benchmark vérifiable.",
+        "sources": [
+          {
+            "title": "New model: DeepSeek: DeepSeek V4.1 Flash 1214",
+            "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "DeepSeek-v4.1-Flash-1214",
+            "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+            "source": "api-docs.deepseek.com"
+          },
+          {
+            "title": "DeepSeek-v4.1-Flash-1214",
+            "url": "https://news.ycombinator.com/item?id=50889013",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "source": "HF Models"
+          }
+        ],
+        "notions": [
+          "appels d'outils parallèles",
+          "computer use",
+          "contexte 1M tokens"
+        ]
+      },
+      {
+        "cat": "Modèles",
+        "title": "Qwen4-35B-A3B : le modèle ouvert le plus téléchargé",
+        "lead": "Qwen4-35B-A3B, un modèle multimodal à experts mixtes (35 Md de paramètres, environ 3 Md actifs), domine les tendances Hugging Face avec plus de 10 000 likes.",
+        "text": "Il a engendré une avalanche de dérivés (GGUF, versions « abliterated » ou « uncensored », distillations), ce qui est un signal d'adoption mais pas de qualité. Les items bruts ne décrivent pas ses capacités.",
+        "sources": [
+          {
+            "title": "Qwen/Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "source": "HF Models"
+          },
+          {
+            "title": "unsloth/Qwen4-35B-A3B-GGUF",
+            "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+            "source": "HF Models"
+          }
+        ],
+        "notions": [
+          "Mixture of Experts",
+          "quantization GGUF",
+          "abliteration"
+        ]
+      },
+      {
+        "cat": "Modèles",
+        "title": "Google lance une vague Gemini : Titanium, Decision 2, Live Duplex, Lyria 4",
+        "lead": "Google DeepMind a annoncé en rafale Gemini Titanium (premier modèle dédié à la cyberdéfense), Gemini Decision 2, Gemini Live 1 et Live Duplex 1, et Lyria 4.",
+        "text": "Titanium est présenté comme le premier modèle frontière spécialisé en cyber. Live Duplex vise des conversations vocales plus naturelles (parler et écouter en même temps). Lyria 4 génère des chansons de 45 secondes à 5 minutes, facturées 0,10 $ par chanson via l'API Gemini. Gemini 4 et Antigravity sont aussi mis en avant pour la recherche scientifique, et un agent créatif entre en préversion dans Flow.",
+        "sources": [
+          {
+            "title": "Advancing frontier cyber defense with Gemini Titanium",
+            "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+            "source": "Google DeepMind"
+          },
+          {
+            "title": "Google launches Titanium, its first dedicated frontier cyber model",
+            "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+            "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+            "source": "Google DeepMind"
+          },
+          {
+            "title": "New model: Google: Lyria 4",
+            "url": "https://openrouter.ai/google/lyria-4",
+            "source": "OpenRouter"
+          }
+        ],
+        "notions": [
+          "modèle de décision",
+          "full-duplex voice",
+          "cyberdéfense IA"
+        ]
+      },
+      {
+        "cat": "Sécurité",
+        "title": "Les attaques par IA deviennent concrètes : Allstate, agents de code, GPT-6 Cyber",
+        "lead": "Allstate a reconnu que sa panne massive venait de cyberattaques pilotées par IA, au moment où une nouvelle classe d'attaques cible les agents de code.",
+        "text": "OpenAI a utilisé GPT-6 Cyber pour montrer que certaines failles NGINX HTTP/2 sont plus exploitables qu'on le pensait. Côté financement, Cyera (sécurité des agents) lève 1 Md$ et Cognition rachète Zellic. Les papiers arXiv sur l'injection de prompt indirecte et la délégation dans les agents de code vont dans le même sens.",
+        "sources": [
+          {
+            "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+            "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "A new kind of cyberattack is targeting coding agents",
+            "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Dynamic Weird Machine Programming",
+            "url": "https://openai.com/index/dynamic-weird-machine-programming",
+            "source": "OpenAI"
+          }
+        ],
+        "notions": [
+          "injection de prompt indirecte",
+          "sécurité des agents de code",
+          "exploitabilité de vulnérabilités"
+        ]
+      },
+      {
+        "cat": "Régulation",
+        "title": "Open source, FTC et États : la pression réglementaire monte",
+        "lead": "Google paiera 1 Md$ dans un accord avec la FTC et laissera les écoles désactiver le mode IA de la recherche.",
+        "text": "En parallèle, des appels au Congrès demandent de protéger l'IA open source et open-weight et de refuser les vérifications d'identité pour les modèles ouverts. Les procureurs généraux des États disent n'avoir pas besoin de nouvelles lois pour encadrer l'IA frontière. Meta ajoute des protections pour adolescents après un accord à 18 Md$, et Adobe permettra de désactiver l'IA générative.",
+        "sources": [
+          {
+            "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+            "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+            "source": "reuters.com"
+          },
+          {
+            "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+            "url": "https://news.ycombinator.com/item?id=50921426",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+            "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "We call upon Congress to protect open source and open-weight A.I.",
+            "url": "https://openintelligence.foundation/protect-open-models/",
+            "source": "openintelligence.foundation"
+          },
+          {
+            "title": "We call upon Congress to protect open source and open-weight A.I.",
+            "url": "https://news.ycombinator.com/item?id=50913048",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "State AGs say they don’t need new laws to rein in frontier AI",
+            "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+            "source": "TechCrunch AI"
+          }
+        ],
+        "notions": [
+          "open-weight",
+          "règlement FTC",
+          "vérification d'identité"
+        ]
+      },
+      {
+        "cat": "Sécurité IA",
+        "title": "Sécurité et gouvernance des labos : critiques et garde-fous",
+        "lead": "D'anciens chercheurs accusent OpenAI et Anthropic d'avoir assoupli leurs standards de sécurité pour rester compétitifs.",
+        "text": "OpenAI publie de son côté un texte affirmant qu'il ne poursuivra pas l'auto-amélioration récursive complète et qu'il gardera la recherche sous direction humaine. Goodfire, l'un de ses auditeurs de sécurité, lève 200 M$ à 2,1 Md$ de valorisation. Un papier critique le dossier de sécurité d'OpenAI comme « aspirationnel ».",
+        "sources": [
+          {
+            "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+            "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Preserving human understanding in the age of superintelligence",
+            "url": "https://openai.com/index/preserving-human-understanding",
+            "source": "OpenAI"
+          },
+          {
+            "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+            "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+            "source": "TechCrunch AI"
+          }
+        ],
+        "notions": [
+          "auto-amélioration récursive",
+          "audit de sécurité IA",
+          "interprétabilité"
+        ]
+      },
+      {
+        "cat": "Business",
+        "title": "Adoption en entreprise et levées de fonds",
+        "lead": "OpenAI affirme que l'usage de l'IA en entreprise a plus que doublé en 2026, avec un écart croissant entre entreprises.",
+        "text": "Google publie des données issues de 60 millions d'interactions : l'IA touche près de 4 métiers sur 5. Ramp lève 3 Md$ et sa valorisation presque doublée en six mois. Meta étend Muse (images, vidéo) aux lunettes et à l'Inde. Ces chiffres viennent des éditeurs eux-mêmes.",
+        "sources": [
+          {
+            "title": "AI use is accelerating. So is the gap between companies.",
+            "url": "https://openai.com/index/enterprise-ai-in-2027",
+            "source": "OpenAI"
+          },
+          {
+            "title": "3 things we learned from 60 million AI interactions",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+            "source": "Google AI"
+          },
+          {
+            "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+            "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+            "source": "TechCrunch AI"
+          }
+        ],
+        "notions": [
+          "adoption entreprise de l'IA",
+          "agents en production"
+        ]
+      },
+      {
+        "cat": "Business",
+        "title": "Sorties vidéo et agents : GPT-6.3 Astra et Skydive en débat",
+        "lead": "GPT-6.3 Astra est loué sur Hacker News pour la création vidéo et la 3D, et OpenAI Skydive suscite un clone open source, Opensky.",
+        "text": "Les discussions portent sur la qualité et le coût de dépendance à l'IA (« l'IA était bon marché jusqu'à ce qu'on ne puisse plus s'en passer »). Les sources sont des fils de discussion, sans spécifications officielles dans les items.",
+        "sources": [
+          {
+            "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+            "source": "simonwillison.net"
+          },
+          {
+            "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+            "url": "https://news.ycombinator.com/item?id=50899404",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Skydive",
+            "url": "https://openai.com/index/meet-skydive/",
+            "source": "openai.com"
+          },
+          {
+            "title": "Skydive",
+            "url": "https://news.ycombinator.com/item?id=50895017",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Opensky – Open-source alternative to OpenAI Skydive",
+            "url": "https://github.com/saadkamal/opensky",
+            "source": "github.com"
+          },
+          {
+            "title": "Opensky – Open-source alternative to OpenAI Skydive",
+            "url": "https://news.ycombinator.com/item?id=50920909",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "génération vidéo",
+          "dépendance aux API IA"
+        ]
+      }
+    ],
+    "papiers": [
+      {
+        "cat": "Vidéo",
+        "title": "PixVerse-Omni : vidéos de 90 s en 2K",
+        "lead": "PixVerse-Omni se présente comme le premier modèle à générer nativement des vidéos de 90 secondes en 2K avec un seul backbone omni-modal.",
+        "text": "Le papier est très mis en avant (46 votes) mais l'affirmation « premier au monde » vient des auteurs.",
+        "sources": [
+          {
+            "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+            "url": "https://huggingface.co/papers/2612.25958",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "génération vidéo omni-modale",
+          "diffusion"
+        ]
+      },
+      {
+        "cat": "Agents",
+        "title": "Auto-amélioration des harnais d'agents",
+        "lead": "BOXBOX propose d'optimiser récursivement le harnais d'un agent pendant de longues exécutions, sans réponses de référence.",
+        "text": "Il a reçu 24 votes. NavRSI aborde la même question en multi-objectif, signe d'une vague de travaux sur l'auto-amélioration récursive.",
+        "sources": [
+          {
+            "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+            "url": "https://huggingface.co/papers/2611.09218",
+            "source": "HF Daily Papers"
+          },
+          {
+            "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+            "url": "https://huggingface.co/papers/2612.25663",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "agent harness",
+          "recursive self-improvement"
+        ]
+      },
+      {
+        "cat": "Interaction",
+        "title": "Désalignement d'attention dans les dialogues avec l'IA",
+        "lead": "L'étude montre que les assistants donnent des réponses pertinentes mais chargées de contenu hors de l'attention immédiate de l'utilisateur.",
+        "text": "Le papier (84 votes) formalise ce problème de désalignement en conversation multi-tours.",
+        "sources": [
+          {
+            "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+            "url": "https://huggingface.co/papers/2612.11568",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "multi-turn",
+          "alignement"
+        ]
+      },
+      {
+        "cat": "Inférence",
+        "title": "Transformer n'importe quel modèle PyTorch en inférence rapide",
+        "lead": "Un papier propose de convertir tout modèle PyTorch en serveur d'inférence LLM rapide sans implémentation spécifique au moteur.",
+        "text": "Cela viserait à réduire la dépendance aux moteurs comme vLLM pour les nouvelles architectures.",
+        "sources": [
+          {
+            "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+            "url": "https://huggingface.co/papers/2612.18018",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "moteur d'inférence",
+          "vLLM"
+        ]
+      },
+      {
+        "cat": "Robotique",
+        "title": "Modèles monde-action pour robots",
+        "lead": "Cosmos-Latent-Policy utilise un modèle vidéo fondation comme politique d'action dans l'espace latent, pour éviter des générateurs vidéo coûteux.",
+        "text": "Plusieurs travaux voisins (Cardea, CoLa-WAM) cherchent aussi à réduire le coût de ces modèles.",
+        "sources": [
+          {
+            "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+            "url": "https://huggingface.co/papers/2612.23913",
+            "source": "HF Daily Papers"
+          },
+          {
+            "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+            "url": "https://huggingface.co/papers/2612.27229",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "world action models",
+          "VLA"
+        ]
+      }
+    ],
+    "sorties": [
+      {
+        "cat": "Modèles",
+        "title": "Lyria 4 : génération musicale par API",
+        "lead": "Lyria 4 de Google génère des morceaux complets de 45 secondes à 5 minutes, à 0,10 $ le morceau via l'API Gemini.",
+        "text": "Google le présente comme un outil de co-production musicale.",
+        "sources": [
+          {
+            "title": "New model: Google: Lyria 4",
+            "url": "https://openrouter.ai/google/lyria-4",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "Lyria 4: Evolving music generation into co-production",
+            "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+            "source": "Google DeepMind"
+          }
+        ],
+        "notions": [
+          "génération musicale",
+          "Lyria"
+        ]
+      },
+      {
+        "cat": "Modèles",
+        "title": "LTX-2.5 : vidéo ouverte très téléchargée",
+        "lead": "Lightricks LTX-2.5 (image vers vidéo) dépasse 3 millions de téléchargements et 16 000 likes sur Hugging Face.",
+        "text": "Les capacités ne sont pas décrites dans les items fournis.",
+        "sources": [
+          {
+            "title": "Lightricks/LTX-2.5",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5",
+            "source": "HF Models"
+          }
+        ],
+        "notions": [
+          "image-to-video",
+          "LTX"
+        ]
+      }
+    ]
+  },
+  "approfondir": [
+    {
+      "label": "🔬 Papiers",
+      "items": [
+        {
+          "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+          "url": "https://huggingface.co/papers/2612.11568",
+          "source": "HF Daily Papers",
+          "meta": "▲84 · Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin et al."
+        },
+        {
+          "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+          "url": "https://huggingface.co/papers/2612.25958",
+          "source": "HF Daily Papers",
+          "meta": "▲46 · Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen et al."
+        },
+        {
+          "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+          "url": "https://huggingface.co/papers/2612.21936",
+          "source": "HF Daily Papers",
+          "meta": "▲36 · Chaozhuo Li, Xin Yao, Yuhui Wang, Zihao Xiao et al."
+        },
+        {
+          "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+          "url": "https://huggingface.co/papers/2612.21769",
+          "source": "HF Daily Papers",
+          "meta": "▲35 · Joowon Kim, Jung Hyun Lee, Joonsuk Park, Eunho Yang et al."
+        },
+        {
+          "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+          "url": "https://huggingface.co/papers/2612.26075",
+          "source": "HF Daily Papers",
+          "meta": "▲34 · Junwei Chen, Jinrui Zhang, Zhiyuan Qi, Lei Zhang et al."
+        },
+        {
+          "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+          "url": "https://huggingface.co/papers/2612.23913",
+          "source": "HF Daily Papers",
+          "meta": "▲29 · Ziyu Shan, Xiao Ma, Gaoyuan Wu, Dikai Liu et al."
+        },
+        {
+          "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+          "url": "https://huggingface.co/papers/2612.26709",
+          "source": "HF Daily Papers",
+          "meta": "▲27 · Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng et al."
+        },
+        {
+          "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+          "url": "https://huggingface.co/papers/2611.09218",
+          "source": "HF Daily Papers",
+          "meta": "▲24 · Yuhao Tan, Hanyun Jiang, Fangkai Yang, Yuan Yao et al."
+        }
+      ]
+    },
+    {
+      "label": "💬 Discussions",
+      "items": [
+        {
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "source": "Hacker News",
+          "meta": "2361pts · 1010 comments"
+        },
+        {
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "source": "Hacker News",
+          "meta": "1775pts · 280 comments"
+        },
+        {
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "source": "Hacker News",
+          "meta": "1691pts · 1477 comments"
+        },
+        {
+          "title": "I don't want your goddamn Claude output",
+          "url": "https://news.ycombinator.com/item?id=50927814",
+          "source": "Hacker News",
+          "meta": "1576pts · 708 comments"
+        },
+        {
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "url": "https://openintelligence.foundation/protect-open-models/",
+          "source": "Hacker News",
+          "meta": "1192pts · 399 comments"
+        },
+        {
+          "title": "openpilot 1.0",
+          "url": "https://blog.comma.ai/openpilot1.0/",
+          "source": "Hacker News",
+          "meta": "1109pts · 438 comments"
+        }
+      ]
+    }
+  ]
+}

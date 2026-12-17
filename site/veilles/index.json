@@ -2,6 +2,16 @@
   "version": 1,
   "veilles": [
     {
+      "date": "2026-12-17",
+      "headline": "DeepSeek V4.1 Flash 1214 : mise à jour orientée agents de code",
+      "counts": {
+        "essentiel": 8,
+        "papiers": 5,
+        "sorties": 2
+      },
+      "itemCount": 2458
+    },
+    {
       "date": "2026-12-14",
       "headline": "GPT-6.3 Astra, nouveau flagship d'OpenAI",
       "counts": {
