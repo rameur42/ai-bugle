@@ -1,0 +1,621 @@
+{
+  "version": 1,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T11:53:51.442Z",
+  "lookbackHours": 102,
+  "itemCount": 1377,
+  "model": "claude-sonnet-5-5",
+  "brief": {
+    "essentiel": [
+      {
+        "cat": "Business",
+        "title": "Fronde des développeurs contre Anthropic",
+        "lead": "Une vague de billets très virulents (« Goodbye, Anthropic », blocage du trafic Anthropic, licence MIT interdisant Claude) domine Hacker News, et la révolte aurait battu un record sur GitHub.",
+        "text": "Le grief central est la restriction d'usage de Claude, notamment l'interdiction de s'en servir pour pré-entraîner de nouveaux modèles, présentée comme de la sécurité par Anthropic et comme une manœuvre anticoncurrentielle par ses détracteurs. Les chiffres de HN mesurent la colère, pas l'ampleur réelle du départ des clients.",
+        "sources": [
+          {
+            "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+            "url": "https://twitter.com/mark_k/status/2134189805395120497",
+            "source": "twitter.com"
+          },
+          {
+            "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+            "url": "https://news.ycombinator.com/item?id=50965083",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+            "url": "https://github.com/the-shop/mitnc",
+            "source": "github.com"
+          },
+          {
+            "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+            "url": "https://news.ycombinator.com/item?id=50966598",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Block Anthropic traffic from your websites",
+            "url": "https://github.com/LEXUGE/robotic",
+            "source": "github.com"
+          },
+          {
+            "title": "Block Anthropic traffic from your websites",
+            "url": "https://news.ycombinator.com/item?id=50976255",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Goodbye, Anthropic",
+            "url": "https://verne.sh/goodbye-anthropic/",
+            "source": "verne.sh"
+          },
+          {
+            "title": "Goodbye, Anthropic",
+            "url": "https://news.ycombinator.com/item?id=50983207",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Anthropic's developer backlash has officially broken a GitHub record",
+            "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+            "source": "twitter.com"
+          },
+          {
+            "title": "Anthropic's developer backlash has officially broken a GitHub record",
+            "url": "https://news.ycombinator.com/item?id=50983734",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Anthropic to block Claude from being used to pretrain new AI models",
+            "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+            "source": "cnbc.com"
+          },
+          {
+            "title": "Anthropic to block Claude from being used to pretrain new AI models",
+            "url": "https://news.ycombinator.com/item?id=50984048",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "licence d'usage de modèles",
+          "distillation",
+          "anticoncurrence",
+          "robots.txt"
+        ]
+      },
+      {
+        "cat": "Régulation",
+        "title": "Anthropic restreint la recherche en IA au nom de la sécurité",
+        "lead": "Anthropic élargit ses « garde-fous sur la recherche en IA » et bloque l'usage de Claude pour pré-entraîner d'autres modèles, ce qui alimente le débat sur un freinage motivé par la sécurité ou par la concurrence.",
+        "text": "TechCrunch pose la question d'un « kneecapping » des concurrents. Le discours d'Anthropic sur le rythme de développement contraste avec les paris de Wall Street sur l'accélération. Des billets HN évoquent aussi un langage « Rattle » vérifié par Anthropic, avec trois bugs trouvés dans son parseur, et une vision de garde-fous imposés par la loi.",
+        "sources": [
+          {
+            "title": "Expanding our safeguards on AI research",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+            "source": "anthropic.com"
+          },
+          {
+            "title": "Expanding our safeguards on AI research",
+            "url": "https://news.ycombinator.com/item?id=50960304",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+            "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+            "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+            "source": "TechCrunch AI"
+          }
+        ],
+        "notions": [
+          "gouvernance de l'IA",
+          "vérification formelle",
+          "pré-entraînement"
+        ]
+      },
+      {
+        "cat": "Modèles",
+        "title": "Mistral 5 : Nano et Flash, ouverts face à la Chine",
+        "lead": "Mistral lance Mistral 5 Nano (95B, 7B actifs) et Flash (422B, 24B actifs), deux modèles multimodaux avec 1M de tokens de contexte, pour contester la domination chinoise de l'open weights.",
+        "text": "Les poids sont publiés en préversion sous le nom NemoChonk. Un utilisateur annonce 107,9 tok/s sur une seule RTX 3090 avec Nano, grâce à la quantification, et Mistral a publié des notes d'architecture.",
+        "sources": [
+          {
+            "title": "New model: Mistral: Mistral 5 Flash",
+            "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "New model: Mistral: Mistral 5 Nano",
+            "url": "https://openrouter.ai/mistralai/mistral-5-nano",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+            "url": "https://github.com/V3sr/chonk.cpp",
+            "source": "github.com"
+          },
+          {
+            "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+            "url": "https://news.ycombinator.com/item?id=50956530",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "Mixture of Experts",
+          "open weights",
+          "quantification",
+          "contexte long"
+        ]
+      },
+      {
+        "cat": "Modèles",
+        "title": "Gemini Helium, successeur de Gemini Hydrogen",
+        "lead": "Google met en ligne Gemini Helium, un modèle multimodal (texte, image, audio, PDF, vidéo) avec 1M de tokens de contexte, raisonnement et appel de fonctions.",
+        "text": "Il est disponible via OpenRouter, avec des versions « latest » et batch. Côté ombre, des incidents sont signalés : un projet GCP entier suspendu pour une supposée violation des CGU Gemini, et une fuite de titres de conversations Gemini.",
+        "sources": [
+          {
+            "title": "New model: Google: Gemini Helium",
+            "url": "https://openrouter.ai/google/gemini-helium",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "Gemini Helium",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "source": "blog.google"
+          },
+          {
+            "title": "Gemini Helium",
+            "url": "https://news.ycombinator.com/item?id=50953587",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+            "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+            "source": "canarics.com"
+          },
+          {
+            "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+            "url": "https://news.ycombinator.com/item?id=50938539",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "I got a live feed of everyone's Gemini chat titles",
+            "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+            "source": "paul.koeck.dev"
+          },
+          {
+            "title": "I got a live feed of everyone's Gemini chat titles",
+            "url": "https://news.ycombinator.com/item?id=50980867",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "Gemini",
+          "contexte 1M",
+          "fuite de données"
+        ]
+      },
+      {
+        "cat": "Modèles",
+        "title": "Meta publie Muse Glimmer 1.5, 30B dense en open weights",
+        "lead": "Meta Superintelligence Labs sort Muse Glimmer 1.5, un modèle multimodal dense de 30B en poids ouverts, conçu pour des workflows agentiques et de code tournant en local sur un seul GPU grand public.",
+        "text": "Il propose 1M de tokens de contexte. Les quantifications GGUF communautaires dépassent déjà 1,5 million de téléchargements, signe d'un intérêt réel pour l'usage local.",
+        "sources": [
+          {
+            "title": "New model: Meta: Muse Glimmer 1.5",
+            "url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "Muse Glimmer 1.5",
+            "url": "https://dev.meta.ai/models/muse-glimmer",
+            "source": "dev.meta.ai"
+          },
+          {
+            "title": "Muse Glimmer 1.5",
+            "url": "https://news.ycombinator.com/item?id=50957517",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "meta-models/Muse-Glimmer-1.5-30B",
+            "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+            "source": "HF Models"
+          }
+        ],
+        "notions": [
+          "modèle dense",
+          "inférence locale",
+          "GGUF"
+        ]
+      },
+      {
+        "cat": "Modèles",
+        "title": "Wave open weights : Qwen4, DeepSeek V4.1 Flash, INTELLECT-4",
+        "lead": "Plusieurs modèles ouverts arrivent : Qwen4-35B-A3B, DeepSeek-V4.1-Flash-1214, et INTELLECT-4 de Prime Intellect, un MoE de 284B (13B actifs) post-entraîné pour des tâches agentiques longues à partir de DeepSeek-V4-Flash-Base.",
+        "text": "Qwen4 totalise des dizaines de millions de téléchargements de quantifications, et des variantes « uncensored » circulent aussitôt. Un hébergeur annonce 812 tok/s sur DeepSeek V4.1 Flash. Le fine-tuning de base ouverte devient la norme.",
+        "sources": [
+          {
+            "title": "Qwen/Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "source": "HF Models"
+          },
+          {
+            "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "source": "HF Models"
+          },
+          {
+            "title": "New model: Prime Intellect: INTELLECT-4",
+            "url": "https://openrouter.ai/prime-intellect/intellect-4",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+            "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+            "source": "compute.cheap"
+          },
+          {
+            "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+            "url": "https://news.ycombinator.com/item?id=50972876",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "post-training agentique",
+          "MoE",
+          "modèles uncensored"
+        ]
+      },
+      {
+        "cat": "Produits",
+        "title": "Voix et vidéo en temps réel chez OpenAI et Thinking Machines",
+        "lead": "OpenAI ajoute le chat vidéo en direct à ChatGPT (GPT-Live-1.2, full-duplex) et Thinking Machines lance son modèle temps réel en préversion limitée.",
+        "text": "La conversation full-duplex, où le modèle écoute pendant qu'il parle, devient l'axe de compétition des assistants. OpenAI détaille aussi son « Intelligent UI », un format de réponse compilé côté serveur.",
+        "sources": [
+          {
+            "title": "GPT‑Live‑1.2 with full-duplex video",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+            "source": "openai.com"
+          },
+          {
+            "title": "GPT‑Live‑1.2 with full-duplex video",
+            "url": "https://news.ycombinator.com/item?id=50953208",
+            "source": "Hacker News (discussion)"
+          },
+          {
+            "title": "OpenAI adds live video chat to ChatGPT",
+            "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Thinking Machines launches its real-time AI model in limited preview",
+            "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+            "source": "TechCrunch AI"
+          }
+        ],
+        "notions": [
+          "full-duplex",
+          "interface générative",
+          "modèle temps réel"
+        ]
+      },
+      {
+        "cat": "Régulation",
+        "title": "Contrôle des exportations de puces : le Sénat durcit le ton",
+        "lead": "Le Sénat américain adopte de nouvelles restrictions à l'export de puces, tandis que Lutnick veut obliger à « brider » les GPU détournés vers la Chine.",
+        "text": "Le secrétaire au Commerce soutient aussi Jensen Huang, mis en cause. Cela pèse sur la chaîne d'approvisionnement en GPU des acteurs non américains.",
+        "sources": [
+          {
+            "title": "US Senate passes new chip export controls",
+            "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+            "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+            "source": "TechCrunch AI"
+          },
+          {
+            "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+            "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+            "source": "TechCrunch AI"
+          }
+        ],
+        "notions": [
+          "export controls",
+          "GPU smuggling",
+          "géopolitique des puces"
+        ]
+      }
+    ],
+    "papiers": [
+      {
+        "cat": "Recherche",
+        "title": "Programmer les poids sans gradient : peut-on remplacer GRPO ?",
+        "lead": "Une série de papiers examine la « weight-space programming », où des agents LLM modifient directement les poids d'un modèle sans descente de gradient, et la compare à GRPO pour le post-training.",
+        "text": "Plusieurs travaux connexes appliquent l'idée (reconnaissance d'activité, ASPIRE, robotique ManiCycle) et soulignent que l'usage d'outils et le raisonnement sont déterminants pour les modèles ouverts. La technique reste jeune et encore peu validée face au RL.",
+        "sources": [
+          {
+            "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+            "url": "https://huggingface.co/papers/2612.25872",
+            "source": "HF Daily Papers"
+          },
+          {
+            "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+            "url": "https://arxiv.org/abs/2612.27474v1",
+            "source": "arXiv"
+          },
+          {
+            "title": "ASPIRE: A Weight-Space Programming System via Generalized Schur-Complement Absorption",
+            "url": "https://arxiv.org/abs/2612.29914v1",
+            "source": "arXiv"
+          }
+        ],
+        "notions": [
+          "weight-space programming",
+          "GRPO",
+          "post-training"
+        ]
+      },
+      {
+        "cat": "Recherche",
+        "title": "Le moyennage de poids efface les connaissances exclusives",
+        "lead": "Un papier montre que la fusion de modèles par moyenne de poids conserve les capacités partagées mais perd silencieusement les connaissances propres à chaque branche.",
+        "text": "Un travail du même auteur montre que le bruit de graine aléatoire fausse les classements de recettes de pré-entraînement à petite échelle. Les décisions de recette basées sur des petits modèles sont donc moins fiables qu'il n'y paraît.",
+        "sources": [
+          {
+            "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+            "url": "https://huggingface.co/papers/2612.30467",
+            "source": "HF Daily Papers"
+          },
+          {
+            "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+            "url": "https://huggingface.co/papers/2612.30317",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "model merging",
+          "bruit de graine",
+          "pré-entraînement"
+        ]
+      },
+      {
+        "cat": "Sécurité",
+        "title": "Le poisoning par déclencheur reste caché malgré le contre-exemple",
+        "lead": "Des documents propres mentionnant le déclencheur relèvent le seuil d'empoisonnement mais laissent la porte dérobée cachée dans le modèle.",
+        "text": "Environ 250 documents empoisonnés suffisent à implanter une backdoor quelle que soit la taille du corpus. Ajouter des mentions propres ne la supprime donc pas : elle est seulement supprimée en apparence.",
+        "sources": [
+          {
+            "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+            "url": "https://huggingface.co/papers/2612.29300",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "data poisoning",
+          "backdoor",
+          "LLM"
+        ]
+      },
+      {
+        "cat": "Évaluation",
+        "title": "Agents : benchmarks plus réalistes",
+        "lead": "PrimePCB teste si des agents peuvent boucler la conception physique de circuits imprimés, et ARC-AGI-3D évalue l'exécution de tâches à partir d'objectifs abstraits dans des scènes 3D.",
+        "text": "TwinEnv-Bench critique l'évaluation des agents dans des conteneurs « serre » trop permissifs, trop éloignés du déploiement réel.",
+        "sources": [
+          {
+            "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+            "url": "https://huggingface.co/papers/2612.31262",
+            "source": "HF Daily Papers"
+          },
+          {
+            "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+            "url": "https://huggingface.co/papers/2612.28817",
+            "source": "HF Daily Papers"
+          },
+          {
+            "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+            "url": "https://huggingface.co/papers/2612.28863",
+            "source": "HF Daily Papers"
+          }
+        ],
+        "notions": [
+          "benchmark d'agents",
+          "ARC-AGI",
+          "évaluation contrefactuelle"
+        ]
+      }
+    ],
+    "sorties": [
+      {
+        "cat": "Modèles",
+        "title": "Muse Glimmer 1.5 (Meta, 30B ouvert)",
+        "lead": "Modèle dense multimodal de 30B en poids ouverts pour agents et code, exécutable sur un seul GPU grand public, avec 1M de tokens de contexte.",
+        "text": "Sa promesse est l'agentique en local, à vérifier par des benchmarks indépendants.",
+        "sources": [
+          {
+            "title": "New model: Meta: Muse Glimmer 1.5",
+            "url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "Muse Glimmer 1.5",
+            "url": "https://dev.meta.ai/models/muse-glimmer",
+            "source": "dev.meta.ai"
+          },
+          {
+            "title": "Muse Glimmer 1.5",
+            "url": "https://news.ycombinator.com/item?id=50957517",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "inférence locale",
+          "open weights"
+        ]
+      },
+      {
+        "cat": "Modèles",
+        "title": "Mistral 5 Nano et Flash",
+        "lead": "Deux modèles multimodaux de raisonnement, de code et d'agents, avec 1M de tokens de contexte, dont Nano en 95B (7B actifs) et Flash en 422B (24B actifs).",
+        "text": "Nano tourne à environ 108 tok/s sur une RTX 3090 selon un utilisateur, ce qui reste un chiffre non vérifié.",
+        "sources": [
+          {
+            "title": "New model: Mistral: Mistral 5 Flash",
+            "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "New model: Mistral: Mistral 5 Nano",
+            "url": "https://openrouter.ai/mistralai/mistral-5-nano",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+            "url": "https://github.com/V3sr/chonk.cpp",
+            "source": "github.com"
+          },
+          {
+            "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+            "url": "https://news.ycombinator.com/item?id=50956530",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "MoE",
+          "contexte 1M"
+        ]
+      },
+      {
+        "cat": "Modèles",
+        "title": "Gemini Helium (Google)",
+        "lead": "Successeur de Gemini Hydrogen, multimodal en entrée avec raisonnement, appel de fonctions et sorties JSON Schema.",
+        "text": "Accessible par API, avec un mode batch.",
+        "sources": [
+          {
+            "title": "New model: Google: Gemini Helium",
+            "url": "https://openrouter.ai/google/gemini-helium",
+            "source": "OpenRouter"
+          },
+          {
+            "title": "Gemini Helium",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+            "source": "blog.google"
+          },
+          {
+            "title": "Gemini Helium",
+            "url": "https://news.ycombinator.com/item?id=50953587",
+            "source": "Hacker News (discussion)"
+          }
+        ],
+        "notions": [
+          "Gemini",
+          "structured output"
+        ]
+      }
+    ]
+  },
+  "approfondir": [
+    {
+      "label": "🔬 Papiers",
+      "items": [
+        {
+          "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+          "url": "https://huggingface.co/papers/2612.23279",
+          "source": "HF Daily Papers",
+          "meta": "▲108 · Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev, German Berezin et al."
+        },
+        {
+          "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+          "url": "https://huggingface.co/papers/2612.28817",
+          "source": "HF Daily Papers",
+          "meta": "▲89 · Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma et al."
+        },
+        {
+          "title": "Demystifying Thinking With Images",
+          "url": "https://huggingface.co/papers/2612.12272",
+          "source": "HF Daily Papers",
+          "meta": "▲61 · Bingyang Wang, Xinyan Velocity Yu, Yunjie Tian, Haozheng Luo et al."
+        },
+        {
+          "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+          "url": "https://huggingface.co/papers/2612.29132",
+          "source": "HF Daily Papers",
+          "meta": "▲54 · Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan et al."
+        },
+        {
+          "title": "FEAL: The First Exam for Agentic Laboratories",
+          "url": "https://huggingface.co/papers/2612.25628",
+          "source": "HF Daily Papers",
+          "meta": "▲54 · Renxiong Wang, Jingxuan Fan, Xueying Ding, Harish Adsule et al."
+        },
+        {
+          "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+          "url": "https://huggingface.co/papers/2612.31363",
+          "source": "HF Daily Papers",
+          "meta": "▲46 · Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang et al."
+        },
+        {
+          "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+          "url": "https://huggingface.co/papers/2612.10994",
+          "source": "HF Daily Papers",
+          "meta": "▲41 · Derek Li, Shaopeng Guo, Chen Zhong, Zhenhang Weng et al."
+        },
+        {
+          "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+          "url": "https://huggingface.co/papers/2612.28863",
+          "source": "HF Daily Papers",
+          "meta": "▲31 · Hengjie Zhu, Yongxin Wang, Dayan Wu, Jingxuan Yu et al."
+        }
+      ]
+    },
+    {
+      "label": "💬 Discussions",
+      "items": [
+        {
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "Hacker News",
+          "meta": "2900pts · 951 comments"
+        },
+        {
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News",
+          "meta": "2122pts · 513 comments"
+        },
+        {
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "source": "Hacker News",
+          "meta": "1692pts · 398 comments"
+        },
+        {
+          "title": "Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
+          "source": "Hacker News",
+          "meta": "1577pts · 635 comments"
+        },
+        {
+          "title": "Goodbye, Anthropic",
+          "url": "https://verne.sh/goodbye-anthropic/",
+          "source": "Hacker News",
+          "meta": "1451pts · 727 comments"
+        },
+        {
+          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+          "url": "https://news.ycombinator.com/item?id=50962809",
+          "source": "Hacker News",
+          "meta": "1180pts · 391 comments"
+        }
+      ]
+    }
+  ]
+}

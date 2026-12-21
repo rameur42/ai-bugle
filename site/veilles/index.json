@@ -2,6 +2,16 @@
   "version": 1,
   "veilles": [
     {
+      "date": "2026-12-21",
+      "headline": "Fronde des développeurs contre Anthropic",
+      "counts": {
+        "essentiel": 8,
+        "papiers": 4,
+        "sorties": 3
+      },
+      "itemCount": 1377
+    },
+    {
       "date": "2026-12-17",
       "headline": "DeepSeek V4.1 Flash 1214 : mise à jour orientée agents de code",
       "counts": {
