@@ -2,6 +2,16 @@
   "version": 1,
   "veilles": [
     {
+      "date": "2026-12-24",
+      "headline": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6",
+      "counts": {
+        "essentiel": 7,
+        "papiers": 5,
+        "sorties": 3
+      },
+      "itemCount": 2595
+    },
+    {
       "date": "2026-12-21",
       "headline": "Fronde des développeurs contre Anthropic",
       "counts": {
